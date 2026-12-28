@@ -56,7 +56,7 @@ GPU. Intel GPUs, Apple GPUs and GPUs on Linux should work but have not been test
 
 **Let Hermes do it.** Send this to Hermes:
 
-> Install the Hermes plugin https://github.com/Perwirapertama/hermes-gpu-dictation and set it up for me. Follow its
+> Install the Hermes plugin https://github.com/ItsMrChengShi/hermes-gpu-dictation and set it up for me. Follow its
 > README, tell me before you download anything, and check that dictation runs on my GPU.
 
 If the plugin is already installed, *"Set up GPU Dictation"* is enough.
@@ -64,7 +64,7 @@ If the plugin is already installed, *"Set up GPU Dictation"* is enough.
 **Or do it yourself:**
 
 ```bash
-hermes plugins install Perwirapertama/hermes-gpu-dictation --enable
+hermes plugins install ItsMrChengShi/hermes-gpu-dictation --enable
 hermes gpu-dictation setup
 hermes config set stt.language en
 hermes config set stt.streaming true

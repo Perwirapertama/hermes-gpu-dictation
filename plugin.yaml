@@ -1,6 +1,6 @@
 name: gpu-dictation
 label: GPU Dictation
-version: 0.1.0
+version: 0.1.1
 description: Fast local speech-to-text on NVIDIA, AMD and Intel GPUs. Runs Whisper through transcribe.cpp (Vulkan, Metal on Apple silicon) and falls back to the CPU. Choose it as speech-to-text provider and dictate; it sets itself up. Disclosure - the first dictation or `hermes gpu-dictation setup` downloads the engine and a model (about 0.9 GB) from pypi.org and huggingface.co; the engine runs as a separate background process while dictation is in use.
 requires_hermes: ">=1.1.1"
 python_dependencies:
